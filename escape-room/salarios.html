@@ -27785,6 +27785,7 @@ initializeRuntime();
 <li><code>PB030</code>: identificador individual del adulto.</li>
 <li><code>PB040</code>: factor de elevación poblacional.</li>
 <li><code>PY010G</code>: salario bruto monetario recibido por el asalariado en el año anterior al de la encuesta.</li>
+<li><code>PL073</code>: número de meses que trabajó como asalariado a tiempo completo durante el año de referencia de los ingresos.</li>
 <li><code>PE041</code>: nivel de estudios terminados por el adulto.</li>
 </ul>
 <p>La variable <code>PE041</code> recoge los siguientes niveles educativos:</p>
@@ -27842,7 +27843,8 @@ initializeRuntime();
 </tr>
 </tbody>
 </table>
-<p>En primer lugar, cargamos el fichero y seleccionamos a las personas que han trabajado <strong>12 meses como asalariadas</strong> durante el año de referencia de los ingresos. De esta forma, evitamos que las diferencias en los ingresos anuales se deban simplemente a que unas personas han trabajado más meses que otras. <strong>Todos los cálculos y análisis de la distribución salarial que realicéis a continuación deberán realizarse utilizando este fichero filtrado</strong>.</p>
+<p>En primer lugar, cargamos el fichero y seleccionamos a las personas que han trabajado <strong>12 meses como asalariadas y a tiempo completo</strong> durante el año de referencia de los ingresos. De esta forma, evitamos que las diferencias en los ingresos anuales se deban a que unas personas han trabajado menos meses o con una jornada laboral inferior a la completa. Así, podremos comparar los salarios de personas que han tenido unas condiciones de trabajo más homogéneas en cuanto a duración y jornada.</p>
+<p><strong>Todos los cálculos y análisis de la distribución salarial que realicéis a continuación deberán realizarse utilizando este fichero filtrado.</strong></p>
 <div class="cell">
 <div>
 <div id="webr-1" class="exercise-cell">
